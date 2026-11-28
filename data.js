@@ -78,12 +78,20 @@ const PORTFOLIO = {
     {
       title: "AI Sentence Corrector",
       desc: "A smart writing companion that helps transform rough text into clear, natural, and well-organized content.",
-      category: "Websites",
+      category: "JS Apps",
       tags: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "AI Integration", "REST API"],
       icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
       featured: false, image: "assets/projects/project-01.png", live: "https://ai-sentence-corrector-2b12.onrender.com/", code: "https://github.com/alpha-nazir/AI-Sentence-Corrector.git"
     },
 
+    {
+      title: "JobPilot AI – AI-Powered Job Portal",
+      desc: "An AI-powered Job platform that connects job seekers and recruiters through intelligent job search, resume analysis, and career assistance.",
+      category: "React Apps"  ,
+      tags: ["React.js", "Node.js", "Express.js", "AI Integration", "REST API", "JWT Authentication", "PostgresSQL"],
+      icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
+      featured: true, image: "assets/projects/project-02.png", live: "https://jobpilot-ai-tawny.vercel.app/", code: "https://github.com/alpha-nazir/JobPilot-AI.git"
+    },
 
     {
       title: "Personal Portfolio",
