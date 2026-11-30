@@ -94,6 +94,15 @@ const PORTFOLIO = {
     },
 
     {
+      title: "NovaChat – Full-Stack AI Chatbot",
+      desc: "An AI-powered chat platform that streams responses in real time, supports edit and regenerate, and securely saves conversation history.",
+      category: "React Apps"  ,
+      tags: ["React.js", "Node.js", "Express.js", "AI Integration", "REST API", "JWT Authentication", "PostgresSQL", "MongoDB"],
+      icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
+      featured: true, image: "assets/projects/project-03.png", live: "https://novachat-cyan.vercel.app/", code: "https://github.com/alpha-nazir/Novachat.git"
+    },
+
+    {
       title: "Personal Portfolio",
       desc: "A modern responsive portfolio website with a dark theme and smooth animations.",
       category: "Websites",
