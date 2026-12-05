@@ -17,10 +17,10 @@ const PORTFOLIO = {
   /* ---------- How many items to show before "View All" ---------- */
   visibleSkills: 4,
   visibleProjects: 4,
-  cv: "assets/cv.pdf",                  // put your CV here (assets/cv.pdf)
+  cv: "assets/Imran_Nasir_Full_Stack_Developer_Resume.pdf",                  // put your CV here (assets/cv.pdf)
 
   /* ---------- Contact ---------- */
-  email: "alphanazeer@gmail.com",
+  email: "alphanazeer0510@gmail.com",
   phone: "+91 63854 86383",
   location: "Tambaram, Chennai-45",
 
