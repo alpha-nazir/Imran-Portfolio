@@ -76,12 +76,20 @@ const PORTFOLIO = {
   */
   projects: [
     {
+      title: "TicketDesk – Customer Support & Ticket Management",
+      desc: "A full-stack helpdesk where customers raise tickets, agents resolve them and admins track SLAs, with real-time notifications and AI-powered ticket triage and reply suggestions.",
+      category: "React Apps",
+      tags: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Socket.io", "JWT Auth", "AI Integration", "REST API"],
+      icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
+      featured: true, image: "assets/projects/project-04.png", live: "https://ticket-desk-eosin.vercel.app/", code: "https://github.com/alpha-nazir/TicketDesk"
+    },
+    {
       title: "AI Sentence Corrector",
       desc: "A smart writing companion that helps transform rough text into clear, natural, and well-organized content.",
       category: "JS Apps",
       tags: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "AI Integration", "REST API"],
       icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
-      featured: false, image: "assets/projects/project-01.png", live: "https://ai-sentence-corrector-2b12.onrender.com/", code: "https://github.com/alpha-nazir/AI-Sentence-Corrector.git"
+      featured: false, image: "assets/projects/project-01.png", live: "https://ai-sentence-corrector-2b12.onrender.com/", code: "https://github.com/alpha-nazir/AI-Sentence-Corrector"
     },
 
     {
@@ -90,7 +98,7 @@ const PORTFOLIO = {
       category: "React Apps"  ,
       tags: ["React.js", "Node.js", "Express.js", "AI Integration", "REST API", "JWT Authentication", "PostgresSQL"],
       icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
-      featured: true, image: "assets/projects/project-02.png", live: "https://jobpilot-ai-tawny.vercel.app/", code: "https://github.com/alpha-nazir/JobPilot-AI.git"
+      featured: true, image: "assets/projects/project-02.png", live: "https://jobpilot-ai-tawny.vercel.app/", code: "https://github.com/alpha-nazir/JobPilot-AI"
     },
 
     {
@@ -99,7 +107,7 @@ const PORTFOLIO = {
       category: "React Apps"  ,
       tags: ["React.js", "Node.js", "Express.js", "AI Integration", "REST API", "JWT Authentication", "PostgresSQL", "MongoDB"],
       icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
-      featured: true, image: "assets/projects/project-03.png", live: "https://novachat-cyan.vercel.app/", code: "https://github.com/alpha-nazir/Novachat.git"
+      featured: true, image: "assets/projects/project-03.png", live: "https://novachat-cyan.vercel.app/", code: "https://github.com/alpha-nazir/Novachat"
     },
 
     {
