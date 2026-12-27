@@ -81,7 +81,7 @@ const PORTFOLIO = {
       category: "React Apps",
       tags: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Socket.io", "JWT Auth", "AI Integration", "REST API"],
       icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
-      featured: true, image: "assets/projects/project-04.png", live: "https://ticket-desk-eosin.vercel.app/", code: "https://github.com/alpha-nazir/TicketDesk"
+      featured: true, image: "assets/projects/project-04.png", live: "https://ticket-desk-eosin.vercel.app", code: "https://github.com/alpha-nazir/TicketDesk"
     },
     {
       title: "AI Sentence Corrector",
@@ -89,7 +89,7 @@ const PORTFOLIO = {
       category: "JS Apps",
       tags: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "AI Integration", "REST API"],
       icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
-      featured: false, image: "assets/projects/project-01.png", live: "https://ai-sentence-corrector-2b12.onrender.com/", code: "https://github.com/alpha-nazir/AI-Sentence-Corrector"
+      featured: false, image: "assets/projects/project-01.png", live: "https://ai-sentence-corrector-2b12.onrender.com", code: "https://github.com/alpha-nazir/AI-Sentence-Corrector"
     },
 
     {
@@ -98,7 +98,7 @@ const PORTFOLIO = {
       category: "React Apps"  ,
       tags: ["React.js", "Node.js", "Express.js", "AI Integration", "REST API", "JWT Authentication", "PostgresSQL"],
       icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
-      featured: true, image: "assets/projects/project-02.png", live: "https://jobpilot-ai-tawny.vercel.app/", code: "https://github.com/alpha-nazir/JobPilot-AI"
+      featured: true, image: "assets/projects/project-02.png", live: "https://jobpilot-ai-tawny.vercel.app", code: "https://github.com/alpha-nazir/JobPilot-AI"
     },
 
     {
@@ -107,7 +107,7 @@ const PORTFOLIO = {
       category: "React Apps"  ,
       tags: ["React.js", "Node.js", "Express.js", "AI Integration", "REST API", "JWT Authentication", "PostgresSQL", "MongoDB"],
       icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
-      featured: true, image: "assets/projects/project-03.png", live: "https://novachat-cyan.vercel.app/", code: "https://github.com/alpha-nazir/Novachat"
+      featured: true, image: "assets/projects/project-03.png", live: "https://novachat-cyan.vercel.app", code: "https://github.com/alpha-nazir/Novachat"
     },
 
     {
@@ -116,7 +116,7 @@ const PORTFOLIO = {
       category: "Websites",
       tags: ["HTML", "CSS", "JavaScript"],
       icon: "◧", colors: ["#1d4ed8", "#0ea5e9"],
-      featured: true, image: "", live: "#", code: "#"
+      featured: true, image: "assets/projects/project-06.png", live: "https://imran-nazir-portfolio.vercel.app", code: "https://github.com/alpha-nazir/Imran-Nazir-Portfolio"
     },
     {
       title: "To-Do List App",
@@ -124,15 +124,15 @@ const PORTFOLIO = {
       category: "JS Apps",
       tags: ["HTML", "CSS", "JavaScript"],
       icon: "✔", colors: ["#6d28d9", "#3b82f6"],
-      featured: true, image: "", live: "#", code: "#"
+      featured: true, image: "assets/projects/project-07.png", live: "https://task-flow-phi-beige.vercel.app/", code: "https://github.com/alpha-nazir/Task-Flow"
     },
     {
       title: "Weather App",
       desc: "Search any city and see live temperature and conditions using a public weather API.",
       category: "JS Apps",
-      tags: ["JavaScript", "API", "CSS"],
+      tags: ["HTML", "JavaScript", "API", "CSS"],
       icon: "☀", colors: ["#0369a1", "#22d3ee"],
-      featured: true, image: "", live: "#", code: "#"
+      featured: true, image: "assets/projects/project-05.png", live: "https://skycast-weather-app-mu-seven.vercel.app", code: "https://github.com/alpha-nazir/SkyCast-Weather-App"
     },
     {
       title: "Restaurant Landing Page",
